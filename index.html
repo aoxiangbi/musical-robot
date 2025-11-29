@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musical Robot | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header class="hero">
+        <h1>Musical Robot</h1>
+        <p class="subtitle">Digital flute keys paired with an autonomous LEGO drummer on BrickPi.</p>
+    </header>
+
+    <main class="container">
+        <section class="intro-card">
+            <img src="images/musical-robot-front.png" alt="Musical robot front view">
+            <div class="intro-text">
+                <h2>Project Summary</h2>
+                <p>Custom digital flute keys plus a LEGO drummer driven by BrickPi. Reads four ultrasonic “keys,” syncs drum hits, runs a non-blocking Python loop for overlapping audio, and keeps an independent emergency stop for safety.</p>
+            </div>
+        </section>
+
+        <section class="video-feature">
+            <div class="video-container">
+                <video controls playsinline webkit-playsinline poster="images/musical-robot-front.png">
+                    <source src="videos/musical-robot-demo.mp4" type="video/mp4">
+                    Your browser does not support HTML5 video.
+                </video>
+            </div>
+            <div class="feature-card">
+                <h2>Demo Highlights</h2>
+                <ul>
+                    <li><strong>Sensing:</strong> 4-channel ultrasonic + touch inputs mapped to pitch.</li>
+                    <li><strong>Actuation:</strong> Motor steps 10°/hit with &lt;3% timing drift.</li>
+                    <li><strong>Safety:</strong> Dedicated e-stop sensor cuts power instantly.</li>
+                    <li><strong>Reproducibility:</strong> Modular Python/BrickPi stack.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Musical Robot</p>
+    </footer>
+</body>
+</html>
