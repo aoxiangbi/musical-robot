@@ -1,6 +1,7 @@
 // 图片点击放大功能
 document.addEventListener('DOMContentLoaded', function() {
-    const images = document.querySelectorAll('.media-grid img');
+    // Update selector to match new HTML structure
+    const images = document.querySelectorAll('.intro-card img');
     const body = document.body;
     
     // 创建遮罩层
